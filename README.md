@@ -135,3 +135,24 @@ Open the local URL displayed in your terminal.
 ## Author
 
 Developed as a hands-on Generative AI and Retrieval-Augmented Generation project.
+
+
+## RAG Architecture
+
+```mermaid
+flowchart TD
+    A[PDF Upload - Streamlit] --> B[PDF Loading - PyPDFLoader]
+    B --> C[Text Splitting - RecursiveCharacterTextSplitter]
+    C --> D[Embeddings - HuggingFace MiniLM]
+    D --> E[Vector Database - ChromaDB]
+
+    F[User Question] --> G[MMR Retriever]
+    E --> G
+    G --> H[Relevant Document Chunks]
+    H --> I[Groq LLM - GPT-OSS-20B]
+    I --> J[Final Answer with Sources]
+    
+    style A fill:#dbeafe,stroke:#2563eb
+    style E fill:#dcfce7,stroke:#16a34a
+    style J fill:#dcfce7,stroke:#16a34a
+```
