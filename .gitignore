@@ -1,0 +1,36 @@
+
+# API keys and environment variables
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# ChromaDB and uploaded documents
+database/chroma_db/
+database/uploads/
+
+# Local generated files
+*.log
+.DS_Store
+
+# IDE
+.vscode/
+
+# Local document registry
+database/documents.json
+
+# Uploaded PDF files
+database/uploads/
+
+documents/*.pdf
+.agents/
